@@ -1,0 +1,9 @@
+node_modules/
+# your own Firebase keys for the shared radar (see firebase-config.example.json)
+firebase-config.json
+# test output and packed builds
+tests/blocked-page.png
+*.zip
+__pycache__/
+.DS_Store
+tests/profile.png

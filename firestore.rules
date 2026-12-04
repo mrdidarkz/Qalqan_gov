@@ -1,0 +1,27 @@
+rules_version = '2';
+// Firestore rules for the shared "Народный радар" on the standalone site (index.html).
+// Everyone reads. A signed-in (anonymous) user may create a report that is not yet confirmed.
+// Only moderators (a document moderators/<uid> created by you in the Firebase console) may confirm or hide.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function isMod() {
+      return request.auth != null && exists(/databases/$(db)/documents/moderators/$(request.auth.uid));
+    }
+    match /radar/{id} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['type', 'city', 'text', 't', 'uid', 'ok', 'hidden'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.ok == false && request.resource.data.hidden == false
+        && request.resource.data.text is string && request.resource.data.text.size() <= 500
+        && request.resource.data.city is string && request.resource.data.city.size() <= 80
+        && request.resource.data.type is string && request.resource.data.type.size() <= 60;
+      allow update: if isMod() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ok', 'hidden']);
+      allow delete: if isMod();
+    }
+    match /moderators/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+  }
+}

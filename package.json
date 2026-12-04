@@ -1,0 +1,17 @@
+{
+  "name": "qalqan-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QALQAN AI: интернет-алаяқтыққа қарсы ұлттық киберқауіпсіздік платформасының прототипі",
+  "scripts": {
+    "build": "python3 build.py",
+    "train": "python3 tools/make_corpus.py && python3 tools/train.py",
+    "icons": "node tools/make-icons.js",
+    "start": "python3 -m http.server 8000",
+    "test": "node tests/run-tests.js && node tests/test-login.js && node tests/test-v2.js && node tests/test-student.js && node tests/collect-strings.js ru && node tests/test-radar.js",
+    "test:extension": "node tests/test-extension.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  }
+}

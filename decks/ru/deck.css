@@ -1,0 +1,55 @@
+/* Qalqan AI deck: the app's own palette. Navy ink, misty blue ground, sky accent, gold for the shield. */
+:root {
+  --ink: #0D2233; --ink2: #4A6274; --bg: #EEF4F8; --card: #FBFCFD; --line: #CFDDE6;
+  --sky: #0089A8; --sky-soft: #D7F0F6; --gold: #E8B400; --mist: #BFD8E3; --red: #B42B2B;
+}
+body { font-family: 'Inter', Arial, sans-serif; color: var(--ink); }
+h1, h2, h3, p, ul, table { margin: 0; }
+section { padding: 128px; background: var(--bg); display: flex; flex-direction: column; gap: 48px; counter-increment: page; }
+section.foot-room { padding: 128px 128px 160px; }
+section.dark { background: var(--ink); color: #EEF4F8; }
+section.accent { background: var(--sky); color: #FBFCFD; }
+h1 { font-family: 'Montserrat', Arial, sans-serif; font-size: 120px; font-weight: 800; line-height: 1.05; letter-spacing: 2px; }
+h2 { font-family: 'Montserrat', Arial, sans-serif; font-size: 72px; font-weight: 800; line-height: 1.1; }
+h3 { font-family: 'Montserrat', Arial, sans-serif; font-size: 44px; font-weight: 700; line-height: 1.15; }
+p { font-size: 32px; line-height: 1.4; }
+.eyebrow { font-size: 24px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--sky); }
+.dark .eyebrow { color: var(--gold); }
+.accent .eyebrow { color: #FBFCFD; }
+.lead { font-size: 44px; line-height: 1.3; }
+.muted { color: var(--ink2); }
+.dark .muted { color: var(--mist); }
+.small { font-size: 24px; line-height: 1.4; }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; line-height: 1.35; color: var(--ink2); }
+.dark .foot { color: var(--mist); }
+.gold { color: var(--gold); }
+.sky { color: var(--sky); }
+
+.row { display: flex; gap: 40px; }
+.grow { flex: 1; }
+.cards { display: grid; gap: 32px; }
+.c2 { grid-template-columns: 1fr 1fr; }
+.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.c4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 16px; }
+.card .tag { font-size: 24px; font-weight: 700; color: var(--sky); letter-spacing: 2px; text-transform: uppercase; }
+.card .body { font-size: 28px; line-height: 1.4; color: var(--ink2); }
+.card.done { border-color: var(--sky); background: var(--sky-soft); }
+.stat { display: flex; flex-direction: column; gap: 8px; }
+.stat .num { font-family: 'Montserrat', Arial, sans-serif; font-size: 104px; font-weight: 800; line-height: 1; color: var(--sky); white-space: nowrap; }
+.stat .lbl { font-size: 32px; line-height: 1.35; color: var(--ink2); }
+.mod { display: flex; gap: 28px; align-items: flex-start; }
+.mod x-icon { width: 64px; height: 64px; color: var(--sky); }
+.shot { width: 300px; height: 600px; object-fit: contain; border-radius: 28px; border: 2px solid var(--line); background: var(--card); }
+.cap { font-size: 24px; color: var(--ink2); width: 300px; }
+.bullet { display: flex; gap: 24px; align-items: flex-start; }
+.bullet x-icon { width: 48px; height: 48px; color: var(--sky); }
+.bullet p { font-size: 32px; }
+table { font-size: 28px; color: var(--ink); }
+.ask p { font-size: 32px; }
+.link { font-size: 28px; font-weight: 600; color: var(--sky); }
+.dark .link { color: var(--gold); }
+
+/* arrival: content rises in, staged */
+.rise { animation: rise 600ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Qalqan AI: фишингтен қорғау",
+  "short_name": "Qalqan AI",
+  "version": "0.1.0",
+  "description": "Жалған банк сайттарын, фишингті және заңсыз онлайн-казиноларды ашпас бұрын тоқтатады. Тексеру браузердің ішінде жүреді.",
+  "icons": { "16": "icons/icon-16.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "permissions": ["tabs", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Qalqan AI: бұл сайтты тексеру",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "48": "icons/icon-48.png" }
+  }
+}

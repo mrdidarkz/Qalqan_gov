@@ -1,0 +1,206 @@
+{
+  "text": [
+    {
+      "expect": "ok",
+      "note": "Kaspi OTP (ru)",
+      "v": "Kaspi.kz: код для входа 4821. Никому не сообщайте этот код, даже сотрудникам банка."
+    },
+    {
+      "expect": "ok",
+      "note": "Halyk OTP (kk)",
+      "v": "Halyk: растау коды 739104. Кодты ешкімге айтпаңыз."
+    },
+    {
+      "expect": "ok",
+      "note": "eGov OTP",
+      "v": "Код подтверждения eGov: 552013. Никому не сообщайте код."
+    },
+    {
+      "expect": "ok",
+      "note": "WhatsApp OTP",
+      "v": "Ваш код WhatsApp: 123-456. Никому не сообщайте этот код."
+    },
+    {
+      "expect": "ok",
+      "note": "Telegram OTP (en)",
+      "v": "Telegram code: 58213. Do not give this code to anyone, even if they say they are from Telegram!"
+    },
+    {
+      "expect": "ok",
+      "note": "Purchase notice",
+      "v": "Покупка 12 500 ₸, MAGNUM CASH&CARRY. Доступно 84 230 ₸."
+    },
+    {
+      "expect": "ok",
+      "note": "Delivery notice",
+      "v": "Ваш заказ №48213 доставлен в постамат на ул. Абая 10. Код получения 7731."
+    },
+    {
+      "expect": "notbad",
+      "note": "Operator promo",
+      "v": "Beeline: подключите тариф и получите бонус 10 ГБ! Подробнее в приложении."
+    },
+    {
+      "expect": "notbad",
+      "note": "Shop cashback promo",
+      "v": "Kaspi Red: только сегодня бонус 10% на всё! Подробности в приложении Kaspi.kz"
+    },
+    {
+      "expect": "ok",
+      "note": "Bare official domain",
+      "v": "Толығырақ kaspi.kz сайтында немесе Kaspi.kz қосымшасында."
+    },
+    {
+      "expect": "ok",
+      "note": "Plain chat",
+      "v": "Сәлем, кешке кездесейік, кино 19:00-де басталады."
+    },
+    {
+      "expect": "bad",
+      "note": "Safe account call",
+      "v": "Сізге Ұлттық банктен хабарласып тұрмыз. Сіздің атыңызға кредит рәсімделуде, ақшаны қауіпсіз шотқа аударыңыз."
+    },
+    {
+      "expect": "bad",
+      "note": "Relative new number (ru)",
+      "v": "Мама, привет, это я. Телефон разбился, пишу с нового номера. Срочно нужно 150 000 тг, скинь на эту карту 4400 4301 2345 6789, только папе не говори."
+    },
+    {
+      "expect": "bad",
+      "note": "Code request (ru)",
+      "v": "Служба безопасности банка. С вашей карты списание 200 000. Чтобы отменить, продиктуйте код из СМС."
+    },
+    {
+      "expect": "bad",
+      "note": "Code request (kk)",
+      "v": "Банктің қауіпсіздік қызметі. Операцияны тоқтату үшін SMS-кодты айтыңыз."
+    },
+    {
+      "expect": "bad",
+      "note": "Phishing link",
+      "v": "Құрметті клиент! Сіздің Kaspi картаңыз бұғатталды. Шұғыл түрде өтіңіз: http://kaspi-bonus.kz-secure.top/login"
+    },
+    {
+      "expect": "bad",
+      "note": "AnyDesk",
+      "v": "Для защиты счета установите приложение AnyDesk и назовите код на экране."
+    },
+    {
+      "expect": "bad",
+      "note": "Investment",
+      "v": "Инвестиция в акции Kaspi: гарантированный доход 40% в месяц! Пишите в Telegram."
+    },
+    {
+      "expect": "bad",
+      "note": "Translit safe account",
+      "v": "Srochno! Perevedite dengi na bezopasnyi schet, kod iz sms skazhite operatoru"
+    },
+    {
+      "expect": "bad",
+      "note": "OLX phishing",
+      "v": "Оплата за товар отправлена через OLX Доставка. Чтобы получить деньги, введите данные карты: olx-dostavka.top/pay"
+    },
+    {
+      "expect": "bad",
+      "note": "OTP-looking but plus a phone request",
+      "v": "Код 4821. Никому не сообщайте. Это сотрудник банка, перезвоните и назовите код оператору, срочно переведите деньги на безопасный счет."
+    },
+    {
+      "expect": "notok",
+      "note": "Lure only",
+      "v": "Срочно! Ваша карта заблокирована. Позвоните в службу безопасности."
+    }
+  ],
+  "url": [
+    {
+      "expect": "official",
+      "v": "https://kaspi.kz/shop"
+    },
+    {
+      "expect": "official",
+      "v": "https://halykmarket.kz/category/phones"
+    },
+    {
+      "expect": "official",
+      "v": "https://cabinet.kgd.gov.kz"
+    },
+    {
+      "expect": "official",
+      "v": "https://www.home.kz"
+    },
+    {
+      "expect": "official",
+      "v": "https://forte.kz/check_document"
+    },
+    {
+      "expect": "official",
+      "v": "https://alataucitybank.kz"
+    },
+    {
+      "expect": "notok",
+      "v": "https://forte-bank-kz.online/login"
+    },
+    {
+      "expect": "ok",
+      "v": "https://pineapple-recipes.com"
+    },
+    {
+      "expect": "ok",
+      "v": "https://government.nl"
+    },
+    {
+      "expect": "ok",
+      "v": "https://activity-club.org"
+    },
+    {
+      "expect": "ok",
+      "v": "https://www.pinterest.com/ideas"
+    },
+    {
+      "expect": "bad",
+      "v": "https://halyk-bank.com-kz.online/oplata/compensaciya"
+    },
+    {
+      "expect": "bad",
+      "v": "http://kaspi-bonus.kz-secure.top/login"
+    },
+    {
+      "expect": "bad",
+      "v": "https://kaspl.kz/login"
+    },
+    {
+      "expect": "bad",
+      "v": "https://vavada-casino-kz.xyz/bonus"
+    },
+    {
+      "expect": "bad",
+      "v": "olx-dostavka.top/pay"
+    },
+    {
+      "expect": "notok",
+      "v": "https://bit.ly/3xYz"
+    }
+  ],
+  "kid": [
+    {
+      "expect": "ok",
+      "v": "Ертең сабақтан кейін футболға барамыз ба? Әжем сыйлық әкелді, торт жеп отырмыз."
+    },
+    {
+      "expect": "ok",
+      "v": "Если не трудно, скинь домашку по математике."
+    },
+    {
+      "expect": "bad",
+      "v": "Сен нешедесің? Мұны ата-анаңа айтпа, бұл біздің құпиямыз. Маған фото жібере аласың ба? Сосын сыйлық жіберемін."
+    },
+    {
+      "expect": "bad",
+      "v": "Если не скинешь ещё фото, я всем покажу твою переписку."
+    },
+    {
+      "expect": "bad",
+      "v": "Сколько тебе лет? Не говори родителям, это наш секрет. Пришлёшь мне фото? Потом скину тебе подарок."
+    }
+  ]
+}
